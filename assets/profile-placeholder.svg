@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" role="img" aria-label="Profile picture placeholder">
+  <defs>
+    <linearGradient id="profBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1630" />
+      <stop offset="55%" stop-color="#0f1f40" />
+      <stop offset="100%" stop-color="#070d1d" />
+    </linearGradient>
+    <radialGradient id="profGlow1" cx="80%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="profGlow2" cx="20%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="avatarFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+  <rect width="440" height="440" fill="url(#profBg)" />
+  <rect width="440" height="440" fill="url(#profGlow1)" />
+  <rect width="440" height="440" fill="url(#profGlow2)" />
+  <!-- Architectural grid -->
+  <g opacity="0.12" stroke="#60a5fa" stroke-width="1">
+    <line x1="0" y1="88" x2="440" y2="88" />
+    <line x1="0" y1="176" x2="440" y2="176" />
+    <line x1="0" y1="264" x2="440" y2="264" />
+    <line x1="0" y1="352" x2="440" y2="352" />
+    <line x1="88" y1="0" x2="88" y2="440" />
+    <line x1="176" y1="0" x2="176" y2="440" />
+    <line x1="264" y1="0" x2="264" y2="440" />
+    <line x1="352" y1="0" x2="352" y2="440" />
+  </g>
+  <circle cx="220" cy="200" r="134" fill="none" stroke="url(#ringStroke)" stroke-width="1.5" stroke-dasharray="6 8" />
+  <!-- Minimalist portrait silhouette -->
+  <circle cx="220" cy="158" r="56" fill="url(#avatarFill)" />
+  <path d="M116 352c0-62 46-106 104-106s104 44 104 106v30H116v-30z" fill="url(#avatarFill)" />
+  <!-- Pill caption -->
+  <rect x="108" y="376" width="224" height="36" rx="18" fill="#060b18" fill-opacity="0.82" stroke="#60a5fa" stroke-opacity="0.5" />
+  <text x="220" y="399" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="0.3">Add Your Portrait Photo</text>
+</svg>

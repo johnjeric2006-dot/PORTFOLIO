@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Featured Case Study 2 screenshot placeholder">
+  <defs>
+    <linearGradient id="cs2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1e" />
+      <stop offset="100%" stop-color="#102145" />
+    </linearGradient>
+    <linearGradient id="cs2bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#cs2bg)" />
+  <rect x="44" y="38" width="812" height="484" rx="18" fill="#0b1326" stroke="#1e3a5f" stroke-width="1.5" />
+  <rect x="44" y="38" width="812" height="44" rx="18" fill="#111d38" />
+  <rect x="44" y="64" width="812" height="18" fill="#111d38" />
+  <circle cx="72" cy="60" r="6" fill="#f87171" opacity="0.85" />
+  <circle cx="94" cy="60" r="6" fill="#fbbf24" opacity="0.85" />
+  <circle cx="116" cy="60" r="6" fill="#34d399" opacity="0.85" />
+  <!-- Board Columns -->
+  <rect x="70" y="104" width="240" height="390" rx="14" fill="#080f20" stroke="#172544" />
+  <rect x="330" y="104" width="240" height="390" rx="14" fill="#080f20" stroke="#172544" />
+  <rect x="590" y="104" width="240" height="390" rx="14" fill="#080f20" stroke="#172544" />
+  <rect x="90" y="126" width="96" height="12" rx="6" fill="#60a5fa" />
+  <rect x="350" y="126" width="114" height="12" rx="6" fill="#22d3ee" />
+  <rect x="610" y="126" width="88" height="12" rx="6" fill="#34d399" />
+  <!-- Column 1 Cards -->
+  <rect x="90" y="156" width="200" height="86" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="108" y="174" width="128" height="11" rx="5.5" fill="#e2e8f0" opacity="0.88" />
+  <rect x="108" y="196" width="162" height="8" rx="4" fill="#64748b" />
+  <rect x="90" y="258" width="200" height="86" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="108" y="276" width="110" height="11" rx="5.5" fill="#e2e8f0" opacity="0.88" />
+  <rect x="108" y="298" width="146" height="8" rx="4" fill="#64748b" />
+  <!-- Column 2 Cards -->
+  <rect x="350" y="156" width="200" height="104" rx="10" fill="#111d38" stroke="#3b82f6" stroke-opacity="0.55" />
+  <rect x="368" y="174" width="138" height="11" rx="5.5" fill="#f1f5f9" />
+  <rect x="368" y="196" width="164" height="8" rx="4" fill="#64748b" />
+  <rect x="368" y="220" width="96" height="16" rx="8" fill="url(#cs2bar)" opacity="0.9" />
+  <rect x="350" y="276" width="200" height="86" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="368" y="294" width="120" height="11" rx="5.5" fill="#e2e8f0" opacity="0.88" />
+  <rect x="368" y="316" width="150" height="8" rx="4" fill="#64748b" />
+  <!-- Column 3 Cards -->
+  <rect x="610" y="156" width="200" height="86" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="628" y="174" width="124" height="11" rx="5.5" fill="#e2e8f0" opacity="0.88" />
+  <rect x="628" y="196" width="154" height="8" rx="4" fill="#64748b" />
+  <rect x="610" y="258" width="200" height="86" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="628" y="276" width="136" height="11" rx="5.5" fill="#e2e8f0" opacity="0.88" />
+  <rect x="628" y="298" width="112" height="8" rx="4" fill="#64748b" />
+  <!-- Caption -->
+  <rect x="314" y="502" width="272" height="34" rx="17" fill="#060b18" stroke="#22d3ee" stroke-opacity="0.55" />
+  <text x="450" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Project 02 Preview Placeholder</text>
+</svg>

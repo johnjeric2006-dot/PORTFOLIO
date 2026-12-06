@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Featured Case Study 3 screenshot placeholder">
+  <defs>
+    <linearGradient id="cs3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b18" />
+      <stop offset="100%" stop-color="#131f44" />
+    </linearGradient>
+    <linearGradient id="cs3hero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.16" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#cs3bg)" />
+  <rect x="44" y="38" width="812" height="484" rx="18" fill="#0b1326" stroke="#1e3a5f" stroke-width="1.5" />
+  <rect x="44" y="38" width="812" height="44" rx="18" fill="#111d38" />
+  <rect x="44" y="64" width="812" height="18" fill="#111d38" />
+  <circle cx="72" cy="60" r="6" fill="#f87171" opacity="0.85" />
+  <circle cx="94" cy="60" r="6" fill="#fbbf24" opacity="0.85" />
+  <circle cx="116" cy="60" r="6" fill="#34d399" opacity="0.85" />
+  <!-- App Bar -->
+  <rect x="70" y="100" width="760" height="44" rx="10" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="92" y="116" width="96" height="12" rx="6" fill="#60a5fa" />
+  <rect x="596" y="117" width="54" height="10" rx="5" fill="#334155" />
+  <rect x="664" y="117" width="54" height="10" rx="5" fill="#334155" />
+  <rect x="734" y="111" width="76" height="22" rx="11" fill="#2563eb" />
+  <!-- Feature Hero -->
+  <rect x="70" y="162" width="760" height="148" rx="14" fill="url(#cs3hero)" stroke="#3b82f6" stroke-opacity="0.38" />
+  <rect x="102" y="190" width="278" height="20" rx="10" fill="#f1f5f9" opacity="0.92" />
+  <rect x="102" y="224" width="380" height="10" rx="5" fill="#93c5fd" opacity="0.72" />
+  <rect x="102" y="246" width="300" height="10" rx="5" fill="#93c5fd" opacity="0.5" />
+  <rect x="102" y="270" width="124" height="24" rx="12" fill="#3b82f6" />
+  <!-- Cards Grid -->
+  <rect x="70" y="330" width="240" height="160" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="330" y="330" width="240" height="160" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="590" y="330" width="240" height="160" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="90" y="350" width="200" height="74" rx="8" fill="#080f20" />
+  <rect x="90" y="440" width="128" height="11" rx="5.5" fill="#93c5fd" />
+  <rect x="350" y="350" width="200" height="74" rx="8" fill="#080f20" />
+  <rect x="350" y="440" width="144" height="11" rx="5.5" fill="#93c5fd" />
+  <rect x="610" y="350" width="200" height="74" rx="8" fill="#080f20" />
+  <rect x="610" y="440" width="112" height="11" rx="5.5" fill="#93c5fd" />
+  <!-- Caption -->
+  <rect x="314" y="502" width="272" height="34" rx="17" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.55" />
+  <text x="450" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Project 03 Preview Placeholder</text>
+</svg>

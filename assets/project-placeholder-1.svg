@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Featured Case Study 1 screenshot placeholder">
+  <defs>
+    <linearGradient id="cs1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b18" />
+      <stop offset="50%" stop-color="#0d1a38" />
+      <stop offset="100%" stop-color="#091229" />
+    </linearGradient>
+    <radialGradient id="cs1glow" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cs1accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#cs1bg)" />
+  <rect width="900" height="560" fill="url(#cs1glow)" />
+  <!-- Window Shell -->
+  <rect x="44" y="38" width="812" height="484" rx="18" fill="#0b1326" stroke="#1e3a5f" stroke-width="1.5" />
+  <rect x="44" y="38" width="812" height="44" rx="18" fill="#111d38" />
+  <rect x="44" y="64" width="812" height="18" fill="#111d38" />
+  <circle cx="72" cy="60" r="6" fill="#f87171" opacity="0.85" />
+  <circle cx="94" cy="60" r="6" fill="#fbbf24" opacity="0.85" />
+  <circle cx="116" cy="60" r="6" fill="#34d399" opacity="0.85" />
+  <rect x="154" y="49" width="290" height="22" rx="11" fill="#070d1d" stroke="#1e293b" />
+  <!-- Sidebar -->
+  <rect x="66" y="102" width="168" height="396" rx="12" fill="#080f20" stroke="#172544" />
+  <rect x="86" y="124" width="102" height="14" rx="7" fill="url(#cs1accent)" />
+  <rect x="86" y="160" width="126" height="10" rx="5" fill="#1e3a5f" />
+  <rect x="86" y="186" width="104" height="10" rx="5" fill="#1e293b" />
+  <rect x="86" y="212" width="118" height="10" rx="5" fill="#1e293b" />
+  <rect x="86" y="238" width="94" height="10" rx="5" fill="#1e293b" />
+  <rect x="86" y="446" width="126" height="32" rx="8" fill="#111d38" stroke="#1e3a5f" />
+  <!-- Hero Dashboard Banner -->
+  <rect x="254" y="102" width="580" height="114" rx="14" fill="url(#cs1accent)" opacity="0.16" stroke="#3b82f6" stroke-opacity="0.4" />
+  <rect x="280" y="128" width="220" height="18" rx="9" fill="#f1f5f9" opacity="0.92" />
+  <rect x="280" y="158" width="340" height="10" rx="5" fill="#93c5fd" opacity="0.65" />
+  <rect x="280" y="178" width="126" height="22" rx="11" fill="#2563eb" />
+  <!-- Metric Cards -->
+  <rect x="254" y="234" width="180" height="104" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="454" y="234" width="180" height="104" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="654" y="234" width="180" height="104" rx="12" fill="#111d38" stroke="#1e3a5f" />
+  <rect x="274" y="254" width="68" height="10" rx="5" fill="#60a5fa" />
+  <rect x="274" y="278" width="118" height="26" rx="6" fill="#1e293b" />
+  <rect x="474" y="254" width="68" height="10" rx="5" fill="#22d3ee" />
+  <rect x="474" y="278" width="118" height="26" rx="6" fill="#1e293b" />
+  <rect x="674" y="254" width="68" height="10" rx="5" fill="#818cf8" />
+  <rect x="674" y="278" width="118" height="26" rx="6" fill="#1e293b" />
+  <!-- Data Table -->
+  <rect x="254" y="356" width="580" height="142" rx="12" fill="#080f20" stroke="#172544" />
+  <rect x="276" y="378" width="536" height="14" rx="7" fill="#111d38" />
+  <rect x="276" y="408" width="440" height="12" rx="6" fill="#172544" />
+  <rect x="276" y="434" width="486" height="12" rx="6" fill="#172544" />
+  <rect x="276" y="460" width="390" height="12" rx="6" fill="#172544" />
+  <!-- Caption -->
+  <rect x="314" y="502" width="272" height="34" rx="17" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.55" />
+  <text x="450" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Project 01 Preview Placeholder</text>
+</svg>

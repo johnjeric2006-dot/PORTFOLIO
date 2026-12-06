@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of Jan jherick — IT Student and Aspiring Web Developer showcasing web development skills, projects, experience, education, and achievements." />
+  <meta name="theme-color" content="#060b18" />
+  <title> Jan jherick — IT Student &amp; Aspiring Web Developer</title>
+
+  <!-- Modern Typography (gracefully falls back to system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Apply saved or system theme before first paint (zero FOUC) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== STICKY GLASS NAVIGATION BAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <!-- EDIT: Replace initials and [YOUR NAME] with your name or personal brand -->
+      <a href="#home" class="brand" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">&lt;&gt;</span>
+        <span class="brand-name">JAN JHERICK</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Premium Sun & Moon Theme Switcher -->
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme"
+          aria-pressed="false" title="Switch theme">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-icon theme-icon-sun">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </span>
+            <span class="theme-icon theme-icon-moon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </span>
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="sr-only" id="theme-toggle-label">Toggle dark and light mode</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Reading Progress Hairline -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Responsive Mobile Navigation Menu -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Entry-Level Opportunities</span>
+          </div>
+
+          <!-- EDIT: Replace [YOUR NAME] with your full name -->
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient">JAN JHERICK TORRES</span>
+          </h1>
+
+          <!-- Animated Role / Specialty Typewriter -->
+          <div class="hero-role" aria-label="IT Student and Aspiring Web Developer">
+            <span class="role-prefix">IT Student</span>
+            <span class="role-sep" aria-hidden="true">/</span>
+            <span class="role-dynamic-wrap">
+              <span class="role-dynamic" id="role-rotator"
+                data-roles="Aspiring Web Developer|Front-End UI Builder|PHP &amp; Laravel Learner|Responsive Web Creator">Aspiring
+                Web Developer</span>
+              <span class="role-cursor" aria-hidden="true"></span>
+            </span>
+          </div>
+
+          <!-- EDIT: Customize your personal introduction -->
+          <p class="hero-description">
+            An Information Technology student passionate about crafting clean, responsive, and user-centered web
+            applications.
+            Focused on mastering modern front-end and back-end web fundamentals while turning ideas into thoughtful,
+            dependable digital experiences.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <span>Explore My Work</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- EDIT: Replace placeholder URLs with your actual social profiles -->
+          <div class="hero-socials" aria-label="Social media profiles">
+            <a href="https://github.com/johnjeric2006-dot" target="_blank" rel="noopener noreferrer" class="social-pill"
+              aria-label="GitHub profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://web.facebook.com/jan.jherick.torres.2024" target="_blank" rel="noopener noreferrer"
+              class="social-pill" aria-label="Facebook profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M22 12.06C22 6.504 17.523 2 12 2S2 6.504 2 12.06c0 5.022 3.657 9.184 8.438 9.94v-7.03h-2.54V12.06h2.54V9.845c0-2.522 1.492-3.915 3.777-3.915 1.094 0 2.238.196 2.238.196v2.476h-1.26c-1.243 0-1.63.775-1.63 1.57v1.888h2.773l-.443 2.91h-2.33V22C18.343 21.244 22 17.082 22 12.06Z" />
+              </svg>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Profile Showcase -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="profile-showcase">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <div class="profile-card">
+              <!-- EDIT: Replace src with your portrait photo (e.g., assets/profile.jpg) -->
+              <img src="assets/JHERICK.jpg" alt="Profile photo placeholder for Jherick" width="400" height="400"
+                class="profile-img" />
+            </div>
+
+            <div class="floating-badge floating-badge-top">
+              <span class="floating-badge-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div>
+                <span class="floating-badge-label">Focus</span>
+                <strong>Web Development</strong>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom">
+              <span class="floating-badge-dot" aria-hidden="true"></span>
+              <div>
+                <span class="floating-badge-label">Degree Track</span>
+                <strong>BS Information Technology</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About Me">
+        <span class="scroll-cue-text">Scroll to explore</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 &mdash; About Me</span>
+          <h2 id="about-heading" class="section-title">Crafting Clean &amp; Dependable Web Experiences</h2>
+          <p class="section-subtitle">
+            A closer look at my programming journey, core technical interests, and the goals driving my growth as a
+            developer.
+          </p>
+        </div>
+
+        <div class="about-bento">
+          <!-- Personal Introduction & Journey -->
+          <article class="card spotlight-card about-lead reveal" data-spotlight>
+            <div class="card-badge-row">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="card-kicker">Background &amp; Journey</span>
+            </div>
+            <h3>Personal Introduction</h3>
+            <!-- EDIT: Replace with your personal story and background -->
+            <p>
+              Hello! I&rsquo;m <strong>[YOUR NAME]</strong>, an Information Technology student based in <strong>[Your
+                City / Country]</strong>.
+              I enjoy turning ideas into structured, reliable, and accessible websites and web applications.
+            </p>
+            <p>
+              Whether I&rsquo;m designing responsive layouts, writing clean JavaScript, or structuring relational
+              databases with PHP, Laravel, and MySQL,
+              I focus on continuous learning, writing readable code, and solving real-world problems thoughtfully.
+            </p>
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <span>Responsive &amp; Accessible UI</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <span>Maintainable Code Structure</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <span>Full-Stack Web Fundamentals</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tech & Programming Interests -->
+          <article class="card spotlight-card about-card reveal reveal-delay-1" data-spotlight>
+            <div class="card-badge-row">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="card-kicker">Curiosity</span>
+            </div>
+            <h3>Tech &amp; Programming Interests</h3>
+            <!-- EDIT: Adjust to match your specific interests -->
+            <ul class="styled-list">
+              <li>Front-end development with clean, responsive, and accessible UI design</li>
+              <li>Back-end web development using PHP, Laravel, and MySQL databases</li>
+              <li>UI/UX prototyping and wireframing with Figma before writing code</li>
+              <li>Version control workflows, code maintainability, and web performance</li>
+            </ul>
+          </article>
+
+          <!-- Career Goals -->
+          <article class="card spotlight-card about-card reveal reveal-delay-2" data-spotlight>
+            <div class="card-badge-row">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+              </span>
+              <span class="card-kicker">Direction</span>
+            </div>
+            <h3>Career Goals</h3>
+            <!-- EDIT: Personalize your short-term and long-term career goals -->
+            <p>
+              My immediate goal is to secure a <strong>Web Development or IT Internship</strong> where I can contribute
+              to real production projects,
+              collaborate with experienced developers, and sharpen my engineering habits.
+            </p>
+            <p>
+              Long term, I aspire to become a well-rounded <strong>Full-Stack Web Developer</strong> who builds
+              dependable, scalable software that makes everyday workflows simpler for users.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 &mdash; Technical Toolkit</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">
+            The programming languages, frameworks, and development tools I work with&mdash;presented cleanly without
+            arbitrary progress bars or fabricated percentages.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category" data-filter-group="skills">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All
+            Skills</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="languages">Programming
+            Languages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="frameworks">Frameworks
+            &amp; Libraries</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Tools &amp;
+            Technologies</button>
+        </div>
+
+        <div class="skills-categories" data-filter-container="skills">
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-group reveal" data-category="languages">
+            <div class="skill-group-header">
+              <span class="skill-group-index">01</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skills-grid">
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-html" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"></path>
+                    <path d="M8 8h8l-.5 4H9l.3 3L12 16l2.7-1 .2-2"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>HTML</h4>
+                  <p>Semantic Structure</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-css" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"></path>
+                    <path d="M8 8h8l-1 8-3 1-3-1-.3-2.5"></path>
+                    <path d="M8.5 12h7"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>CSS</h4>
+                  <p>Responsive Layouts</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-js" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                    <path d="M10 9v6a2 2 0 0 1-2 2"></path>
+                    <path
+                      d="M16 10.5c0-1-.8-1.5-1.8-1.5s-1.7.6-1.7 1.5c0 2 3.8 1.5 3.8 3.8 0 1-.8 1.7-2 1.7s-2-.6-2-1.7">
+                    </path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>JavaScript</h4>
+                  <p>Interactive Logic</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-php" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="12" rx="10" ry="6.5"></ellipse>
+                    <path d="M7.5 14v-4h1.6a1.1 1.1 0 0 1 0 2.2H7.5"></path>
+                    <path d="M11.5 10v4"></path>
+                    <path d="M11.5 12h2"></path>
+                    <path d="M13.5 10v4"></path>
+                    <path d="M15.8 14v-4h1.5a1.1 1.1 0 0 1 0 2.2h-1.5"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>PHP</h4>
+                  <p>Server-Side Scripting</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 2: Frameworks & Libraries -->
+          <div class="skill-group reveal" data-category="frameworks">
+            <div class="skill-group-header">
+              <span class="skill-group-index">02</span>
+              <h3>Frameworks &amp; Libraries</h3>
+            </div>
+            <div class="skills-grid">
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-laravel" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 7.5 8 5l4 2.5v5L8 15l-4-2.5v-5Z"></path>
+                    <path d="M12 12.5 16 10l4 2.5v4.5L16 19.5l-4-2.5v-4.5Z"></path>
+                    <path d="M8 15v4l4 2 4-1.5"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Laravel</h4>
+                  <p>PHP Web Framework</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-bootstrap" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="4"></rect>
+                    <path d="M9.5 8.5h3.2a1.8 1.8 0 0 1 0 3.5H9.5v-3.5Z"></path>
+                    <path d="M9.5 12h3.7a1.9 1.9 0 0 1 0 3.8H9.5V12Z"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Bootstrap</h4>
+                  <p>UI Component Library</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 3: Tools & Technologies -->
+          <div class="skill-group reveal" data-category="tools">
+            <div class="skill-group-header">
+              <span class="skill-group-index">03</span>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <div class="skills-grid">
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-git" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="6" cy="6" r="2.5"></circle>
+                    <circle cx="18" cy="6" r="2.5"></circle>
+                    <circle cx="6" cy="18" r="2.5"></circle>
+                    <path d="M6 8.5v7"></path>
+                    <path d="M18 8.5c0 4.5-6 4-12 7"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Git</h4>
+                  <p>Version Control</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-github" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>GitHub</h4>
+                  <p>Code Collaboration</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-vscode" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m16 3 4 2v14l-4 2-10-8.5L4 14l-1-2 1-2 2 1.5L16 3Z"></path>
+                    <path d="M16 3v18"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>VS Code</h4>
+                  <p>Development Environment</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-mysql" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                    <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                    <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>MySQL</h4>
+                  <p>Relational Database</p>
+                </div>
+              </article>
+
+              <article class="card spotlight-card skill-card" data-spotlight>
+                <div class="skill-icon skill-icon-figma" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 3h3v6H9a3 3 0 0 1 0-6Z"></path>
+                    <path d="M12 3h3a3 3 0 0 1 0 6h-3V3Z"></path>
+                    <path d="M9 9h3v6H9a3 3 0 0 1 0-6Z"></path>
+                    <circle cx="15" cy="12" r="3"></circle>
+                    <path d="M9 15h3v3a3 3 0 1 1-3-3Z"></path>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Figma</h4>
+                  <p>UI/UX Prototyping</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & EDUCATION TIMELINE ==================== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 &mdash; Journey &amp; Credentials</span>
+          <h2 id="experience-heading" class="section-title">Experience &amp; Education</h2>
+          <p class="section-subtitle">
+            My educational background and hands-on internship experience.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter experience and education"
+          data-filter-group="experience">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false"
+            data-filter="education">Education</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false"
+            data-filter="internship">Internship</button>
+        </div>
+
+        <div class="timeline" data-filter-container="experience">
+          <!-- EDIT: Educational Background -->
+          <article class="timeline-item reveal" data-category="education">
+            <div class="timeline-node timeline-node-edu" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="card spotlight-card timeline-card" data-spotlight>
+              <div class="timeline-header">
+                <div>
+                  <div class="tag-row">
+                    <span class="tag tag-accent">Education</span>
+                  </div>
+                  <h3>Bachelor of Science in Information Technology</h3>
+                  <p class="timeline-org">Davao del Sur State College</p>
+                </div>
+                <span class="timeline-date">August 2024 &ndash; June 2028</span>
+              </div>
+              <p class="timeline-summary">
+                <strong>Relevant Coursework:</strong> [Web Development, Database Management Systems, Object-Oriented
+                Programming, Systems Analysis &amp; Design]
+              </p>
+              <div class="tech-tags">
+                <span>Web Development</span>
+                <span>Database Systems</span>
+                <span>OOP</span>
+                <span>Systems Design</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDIT: Internship -->
+          <article class="timeline-item reveal" data-category="internship">
+            <div class="timeline-node" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+              </svg>
+            </div>
+            <div class="card spotlight-card timeline-card" data-spotlight>
+              <div class="timeline-header">
+                <div>
+                  <div class="tag-row">
+                    <span class="tag tag-indigo">Internship</span>
+                    <span class="tag tag-placeholder">OJT</span>
+                  </div>
+                  <h3>Student Intern</h3>
+                  <p class="timeline-org">College of Agriculture and Related Sciences</p>
+                </div>
+                <span class="timeline-date">March 2026 &ndash; June 2026</span>
+              </div>
+              <ul class="styled-list">
+                <li>Involved in networking tasks like troubleshooting</li>
+              </ul>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>GitHub</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS (CASE STUDIES) ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 &mdash; Selected Work</span>
+          <h2 id="projects-heading" class="section-title">Featured Project</h2>
+          <p class="section-subtitle">
+            A case-study showcase ready for your real project screenshot, live demo, and GitHub repository.
+          </p>
+        </div>
+
+        <div class="projects-showcase">
+          <!-- EDIT: Project 01 — Featured Wide Case Study -->
+          <article class="card spotlight-card project-card project-card-featured reveal" data-spotlight>
+            <div class="project-media">
+              <img src="assets/project-placeholder-1.svg" alt="Screenshot placeholder for Project 1" width="900"
+                height="560" loading="lazy" />
+              <span class="media-badge">Sample Placeholder</span>
+            </div>
+            <div class="project-body">
+              <div class="project-eyebrow">
+                <span class="project-num">01</span>
+                <span>Featured Case Study</span>
+              </div>
+              <h3>[Project 1 &mdash; e.g., Student Portal Web App]</h3>
+              <p>
+                [Brief description of the project&rsquo;s purpose, key features, and your role. Replace this text and
+                the screenshot with your own completed or in-progress project to present it like a polished case study.]
+              </p>
+              <div class="project-meta-grid">
+                <div>
+                  <span class="meta-label">Role</span>
+                  <span class="meta-val">[Your Role]</span>
+                </div>
+                <div>
+                  <span class="meta-label">Type</span>
+                  <span class="meta-val">[Academic / Personal]</span>
+                </div>
+              </div>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-modal-trigger
+                  data-modal-title="[Project 1 — e.g., Student Portal Web App]"
+                  data-modal-subtitle="Case Study 01 • Sample Project Placeholder"
+                  data-modal-image="assets/project-placeholder-1.svg"
+                  data-modal-description="Replace this placeholder with your live project URL, architectural notes, and key features. Edit the card inside the Featured Projects section of index.html."
+                  data-modal-tags="HTML,CSS,PHP,MySQL,Bootstrap"
+                  data-modal-link="https://github.com/your-username/project-1"
+                  data-modal-link-label="Open GitHub Repository">
+                  <span>View Case Study</span>
+                  <svg class="btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </button>
+                <a href="https://github.com/your-username/project-1" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 &mdash; Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Let&rsquo;s Connect &amp; Build Together</h2>
+          <p class="section-subtitle">
+            Interested in discussing an internship opportunity, collaborating on a web project, or connecting about
+            technology? I&rsquo;d love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Channels -->
+          <div class="contact-info reveal">
+            <div class="card spotlight-card contact-card" data-spotlight>
+              <h3>Direct Channels</h3>
+              <p class="contact-lead">
+                Replace these placeholder details with your actual email address and active social profiles.
+              </p>
+
+              <ul class="contact-list">
+                <!-- EDIT: Replace your.email@example.com with your real email -->
+                <li class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Email Address</span>
+                    <a href="mailto:johnjeric2006@gmail.com" class="contact-value"
+                      id="contact-email-link">johnjeric2006@gmail.com</a>
+                  </div>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-copy="johnjeric2006@gmail.com"
+                    aria-label="Copy email address">
+                    Copy
+                  </button>
+                </li>
+
+                <!-- EDIT: Replace with your GitHub profile -->
+                <li class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">GitHub</span>
+                    <a href="https://github.com/johnjeric2006-dot" target="_blank" rel="noopener noreferrer"
+                      class="contact-value">github.com/johnjeric2006-dot</a>
+                  </div>
+                </li>
+
+                <!-- EDIT: Replace with your Facebook profile -->
+                <li class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M22 12.06C22 6.504 17.523 2 12 2S2 6.504 2 12.06c0 5.022 3.657 9.184 8.438 9.94v-7.03h-2.54V12.06h2.54V9.845c0-2.522 1.492-3.915 3.777-3.915 1.094 0 2.238.196 2.238.196v2.476h-1.26c-1.243 0-1.63.775-1.63 1.57v1.888h2.773l-.443 2.91h-2.33V22C18.343 21.244 22 17.082 22 12.06Z" />
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Facebook</span>
+                    <a href="https://web.facebook.com/jan.jherick.torres.2024" target="_blank" rel="noopener noreferrer"
+                      class="contact-value">Jan jherick Torres</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="card spotlight-card contact-form-card reveal reveal-delay-1" data-spotlight>
+            <h3>Contact Me</h3>
+            <p class="contact-lead">Have a question or project in mind? Send me a message!</p>
+            <!-- EDIT: Replace YOUR_FORM_ID with your actual Formspree form ID -->
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/xrpkgogd" method="POST"
+              novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your Name" autocomplete="name"
+                    required />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Your Email <span aria-hidden="true">*</span></label>
+                  <input type="email" id="contact-email" name="email" placeholder="Your Email" autocomplete="email"
+                    required />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Your Message <span aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-glow btn-full" id="contact-submit-btn">
+                <span>Send Message</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">&lt;&gt;</span>
+            <span class="brand-name">[YOUR NAME]</span>
+          </a>
+          <p class="footer-tagline">IT Student &amp; Aspiring Web Developer building clean, responsive, and modern web
+            experiences.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer quick links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Footer social links">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+          </a>
+          <a href="https://facebook.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M22 12.06C22 6.504 17.523 2 12 2S2 6.504 2 12.06c0 5.022 3.657 9.184 8.438 9.94v-7.03h-2.54V12.06h2.54V9.845c0-2.522 1.492-3.915 3.777-3.915 1.094 0 2.238.196 2.238.196v2.476h-1.26c-1.243 0-1.63.775-1.63 1.57v1.888h2.773l-.443 2.91h-2.33V22C18.343 21.244 22 17.082 22 12.06Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> [YOUR NAME]. All rights reserved.</p>
+        <a href="#home" class="back-to-top-inline" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-to-top-fab" id="back-to-top" aria-label="Scroll back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Case Study & Certificate Preview Modal -->
+  <div class="modal-overlay" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img src="" alt="" id="modal-image" class="modal-image" />
+        <p class="modal-description" id="modal-description"></p>
+        <div class="tech-tags modal-tags" id="modal-tags" hidden></div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modal-link" hidden>Open
+          Link</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
