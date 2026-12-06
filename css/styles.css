@@ -127,7 +127,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   margin: 0;
   font-family: var(--font-display);
   color: var(--text-primary);
@@ -240,7 +243,7 @@ textarea {
   opacity: 1;
 }
 
-.spotlight-card > * {
+.spotlight-card>* {
   position: relative;
   z-index: 1;
 }
@@ -738,8 +741,13 @@ textarea {
 }
 
 @keyframes orbFloat {
-  0% { transform: translate(0, 0) scale(1); }
-  100% { transform: translate(28px, 22px) scale(1.06); }
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate(28px, 22px) scale(1.06);
+  }
 }
 
 .hero-layout {
@@ -776,8 +784,15 @@ textarea {
 }
 
 @keyframes pulseDot {
-  0%, 100% { box-shadow: 0 0 0 4px var(--success-soft); }
-  50% { box-shadow: 0 0 0 8px transparent; }
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px var(--success-soft);
+  }
+
+  50% {
+    box-shadow: 0 0 0 8px transparent;
+  }
 }
 
 .hero-title {
@@ -837,8 +852,16 @@ textarea {
 }
 
 @keyframes cursorBlink {
-  0%, 49% { opacity: 1; }
-  50%, 100% { opacity: 0; }
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
 }
 
 .hero-description {
@@ -1185,28 +1208,101 @@ textarea {
   transform: scale(1.08);
 }
 
-.skill-icon-html { background: rgba(234, 88, 12, 0.12); color: #ea580c; }
-.skill-icon-css { background: rgba(37, 99, 235, 0.12); color: #2563eb; }
-.skill-icon-js { background: rgba(202, 138, 4, 0.14); color: #ca8a04; }
-.skill-icon-php { background: rgba(99, 102, 241, 0.14); color: #6366f1; }
-.skill-icon-laravel { background: rgba(239, 68, 68, 0.13); color: #ef4444; }
-.skill-icon-bootstrap { background: rgba(124, 58, 237, 0.13); color: #7c3aed; }
-.skill-icon-git { background: rgba(240, 80, 50, 0.13); color: #e04f33; }
-.skill-icon-github { background: var(--surface-elevated); color: var(--text-primary); border: 1px solid var(--border); }
-.skill-icon-vscode { background: rgba(14, 165, 233, 0.13); color: #0284c7; }
-.skill-icon-mysql { background: rgba(13, 148, 136, 0.13); color: #0d9488; }
-.skill-icon-figma { background: rgba(219, 39, 119, 0.13); color: #db2777; }
+.skill-icon-html {
+  background: rgba(234, 88, 12, 0.12);
+  color: #ea580c;
+}
 
-[data-theme="dark"] .skill-icon-html { color: #fb923c; }
-[data-theme="dark"] .skill-icon-css { color: #60a5fa; }
-[data-theme="dark"] .skill-icon-js { color: #facc15; }
-[data-theme="dark"] .skill-icon-php { color: #a5b4fc; }
-[data-theme="dark"] .skill-icon-laravel { color: #f87171; }
-[data-theme="dark"] .skill-icon-bootstrap { color: #c4b5fd; }
-[data-theme="dark"] .skill-icon-git { color: #fb7185; }
-[data-theme="dark"] .skill-icon-vscode { color: #38bdf8; }
-[data-theme="dark"] .skill-icon-mysql { color: #2dd4bf; }
-[data-theme="dark"] .skill-icon-figma { color: #f472b6; }
+.skill-icon-css {
+  background: rgba(37, 99, 235, 0.12);
+  color: #2563eb;
+}
+
+.skill-icon-js {
+  background: rgba(202, 138, 4, 0.14);
+  color: #ca8a04;
+}
+
+.skill-icon-php {
+  background: rgba(99, 102, 241, 0.14);
+  color: #6366f1;
+}
+
+.skill-icon-laravel {
+  background: rgba(239, 68, 68, 0.13);
+  color: #ef4444;
+}
+
+.skill-icon-bootstrap {
+  background: rgba(124, 58, 237, 0.13);
+  color: #7c3aed;
+}
+
+.skill-icon-git {
+  background: rgba(240, 80, 50, 0.13);
+  color: #e04f33;
+}
+
+.skill-icon-github {
+  background: var(--surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.skill-icon-vscode {
+  background: rgba(14, 165, 233, 0.13);
+  color: #0284c7;
+}
+
+.skill-icon-mysql {
+  background: rgba(13, 148, 136, 0.13);
+  color: #0d9488;
+}
+
+.skill-icon-figma {
+  background: rgba(219, 39, 119, 0.13);
+  color: #db2777;
+}
+
+[data-theme="dark"] .skill-icon-html {
+  color: #fb923c;
+}
+
+[data-theme="dark"] .skill-icon-css {
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .skill-icon-js {
+  color: #facc15;
+}
+
+[data-theme="dark"] .skill-icon-php {
+  color: #a5b4fc;
+}
+
+[data-theme="dark"] .skill-icon-laravel {
+  color: #f87171;
+}
+
+[data-theme="dark"] .skill-icon-bootstrap {
+  color: #c4b5fd;
+}
+
+[data-theme="dark"] .skill-icon-git {
+  color: #fb7185;
+}
+
+[data-theme="dark"] .skill-icon-vscode {
+  color: #38bdf8;
+}
+
+[data-theme="dark"] .skill-icon-mysql {
+  color: #2dd4bf;
+}
+
+[data-theme="dark"] .skill-icon-figma {
+  color: #f472b6;
+}
 
 .skill-info h4 {
   font-size: 1.02rem;
@@ -1945,8 +2041,15 @@ textarea {
 }
 
 @keyframes modalIn {
-  from { opacity: 0; transform: translateY(14px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .modal-header {
